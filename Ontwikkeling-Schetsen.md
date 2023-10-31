@@ -33,6 +33,7 @@ Wat ik meer moet gaan doen
 > Ik moet vaker gaan sporten bijvoorbeeld golfen of padellen met vrienden. 
 
 Wat ik wil gaan doen 
+
 > Meer reizen
 
 > Leren snowboarden
