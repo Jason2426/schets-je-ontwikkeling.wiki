@@ -27,6 +27,9 @@
 
 > Zoals je misschien al hebt gelezen heb ik gekozen om nummer 2 nog verder uit te werken omdat ik dit zelf het beste idee vond en het leukst. 
 
+![image](https://github.com/Jason2426/schets-je-ontwikkeling/assets/143999883/534a6e44-45a9-488a-a8da-3dff4349ca64)
+
+
 
 
 
