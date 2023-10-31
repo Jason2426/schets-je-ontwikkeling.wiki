@@ -5,7 +5,7 @@ Welkom bij deze wiki, hier kun je al mijn schetsen vinden en ook de praatplaat.
 ### Studie 
 
 Wat ging of gaat er goed in Sem 1 
-> Het schetsen ging erg goed, eerst was ik er sceptisch over. 
+> Het schetsen ging erg goed, aan het begin was ik er sceptisch over. 
 
 Waar had of heb ik moeite mee in Sem 1 
 > Het inleveren van bewijslast vond ik eerst wel lastig maar ik begin er gelukkig beter in te worden. 
