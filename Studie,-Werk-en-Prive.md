@@ -1,4 +1,4 @@
-Welkom bij deze wiki, hier kun je al mijn schetsen vinden en ook de praatplaat.
+Welkom bij deze pagina, hier heb ik voordat ik de praatplaat heb gemaakt dingen bedacht om erin te zetten.
 
 ##  Praatplaat Tekst 
 
